@@ -27,7 +27,7 @@ export default function Home() {
           <div onClick={(e) => e.stopPropagation()}>
             
             <Add 
-            isActive={clicked} Toggle={() => setClicked(!clicked)} onClose={() => setClicked(false)} />
+             Toggle={() => setClicked(!clicked)} onClose={() => setClicked(false)} />
           </div>
         </div>
       )}
