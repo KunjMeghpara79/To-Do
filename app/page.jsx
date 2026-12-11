@@ -25,7 +25,9 @@ export default function Home() {
         >
           {/* Stops clicks inside <Add /> from closing the modal */}
           <div onClick={(e) => e.stopPropagation()}>
-            <Add onClose={() => setClicked(false)} />
+            
+            <Add 
+            isActive={clicked} Toggle={() => setClicked(!clicked)} onClose={() => setClicked(false)} />
           </div>
         </div>
       )}
